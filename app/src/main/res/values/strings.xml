@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Textes d'interface, repris mot pour mot des maquettes (canvas « Enregistreur Appareils Auditifs »). -->
+<resources>
+    <string name="app_name">Enregistreur</string>
+
+    <!-- Écran d'enregistrement -->
+    <string name="record_title">Enregistreur</string>
+    <string name="cd_recordings">Mes enregistrements</string>
+    <string name="cd_settings">Réglages</string>
+    <string name="devices_connected">Appareils connectés</string>
+    <string name="devices_not_connected">Appareils non connectés</string>
+    <string name="mic_label">Micro utilisé</string>
+    <string name="mic_hearing_aids">Micro de vos appareils</string>
+    <string name="mic_phone">Micro du téléphone</string>
+    <string name="mic_activating_label">En cours…</string>
+    <string name="mic_activating">Activation du micro de vos appareils</string>
+    <string name="cd_activating">Activation en cours</string>
+    <string name="sound_received">Son reçu</string>
+    <string name="level_calm">Calme</string>
+    <string name="level_waiting">En attente</string>
+    <string name="level_good">Bon niveau</string>
+    <string name="level_weak">Faible</string>
+    <string name="duration_caption">Durée</string>
+    <string name="activating_caption">Cela prend quelques secondes</string>
+    <string name="recording_live">Enregistrement en cours</string>
+    <string name="action_record">Enregistrer</string>
+    <string name="action_record_phone">Enregistrer\navec le téléphone</string>
+    <string name="cd_start">Démarrer l\'enregistrement</string>
+    <string name="cd_start_phone">Enregistrer avec le micro du téléphone</string>
+    <string name="action_cancel">Annuler</string>
+    <string name="action_stop">Arrêter</string>
+    <string name="cd_stop">Arrêter l\'enregistrement</string>
+    <string name="recording_paused">En pause</string>
+    <string name="recording_paused_interruption">En pause pendant l\'appel</string>
+    <string name="paused_interruption_caption">L\'enregistrement reprendra tout seul.</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Reprendre</string>
+    <string name="cd_pause">Mettre l\'enregistrement en pause</string>
+    <string name="cd_resume">Reprendre l\'enregistrement</string>
+    <string name="alert_fallback_title">On enregistre avec le téléphone</string>
+    <string name="alert_fallback_body">Le micro de vos appareils n\'a pas répondu. Posez le téléphone près de la personne qui parle.</string>
+    <string name="alert_disconnected_title">Appareils déconnectés à %s</string>
+    <string name="alert_disconnected_body">L\'enregistrement continue avec le téléphone. Il repassera sur vos appareils dès leur retour.</string>
+    <string name="alert_vibrations">Signalé par %d vibrations</string>
+    <string name="action_retry">Réessayer</string>
+    <string name="help_title">Connecter vos appareils</string>
+    <string name="help_step_1">Vérifiez qu\'ils sont allumés et dans vos oreilles.</string>
+    <string name="help_step_2">Ouvrez les réglages Bluetooth du téléphone.</string>
+    <string name="help_step_3">Touchez vos appareils dans la liste, puis revenez ici.</string>
+    <string name="action_bluetooth_settings">Ouvrir les réglages Bluetooth</string>
+
+    <!-- Autorisations (affiché tant que le micro n'est pas autorisé) -->
+    <string name="action_continue">Continuer</string>
+    <string name="permissions_title">Deux autorisations</string>
+    <string name="permissions_lead">Android va vous les demander une par une.</string>
+    <string name="permission_mic_title">Micro</string>
+    <string name="permission_mic_body">Pour enregistrer le son.</string>
+    <string name="permission_notifications_title">Notifications</string>
+    <string name="permission_notifications_body">Pour voir l\'enregistrement en cours sur l\'écran verrouillé, et le mettre en pause ou l\'arrêter sans déverrouiller.</string>
+    <string name="permission_open_settings">Ouvrir les réglages</string>
+    <string name="permission_granted">Autorisé</string>
+    <string name="action_allow">Autoriser</string>
+
+    
+    <!-- Mes enregistrements -->
+    <string name="recordings_title">Mes enregistrements</string>
+    <string name="cd_back">Retour</string>
+    <string name="recordings_empty">Aucun enregistrement pour l\'instant.</string>
+    <string name="history_hearing_aids">Vos appareils</string>
+    <string name="history_aids_then_phone">Appareils, puis téléphone</string>
+    <string name="history_phone">Téléphone</string>
+    <string name="action_listen">Écouter</string>
+    <string name="action_share">Partager</string>
+    <string name="action_delete">Supprimer</string>
+    <string name="delete_title">Supprimer cet enregistrement ?</string>
+    <string name="delete_body">%s. Le fichier sera effacé du téléphone.</string>
+    <string name="action_confirm">Confirmer</string>
+    <string name="mic_history_unknown">Micro inconnu</string>
+    <string name="date_today">Aujourd\'hui, %s</string>
+    <string name="date_yesterday">Hier, %s</string>
+    <string name="date_other">%1$s, %2$s</string>
+    <string name="duration_seconds">%d s</string>
+    <string name="duration_minutes">%1$d min %2$02d s</string>
+    <string name="duration_hours">%1$d h %2$02d min</string>
+
+    <!-- Lecteur -->
+    <string name="player_title">Écouter</string>
+    <string name="action_play">Lecture</string>
+    <string name="cd_play">Lire l\'enregistrement</string>
+    <string name="cd_pause_playback">Mettre la lecture en pause</string>
+    <string name="action_back_10">−10 s</string>
+    <string name="action_forward_10">+10 s</string>
+    <string name="cd_back_10">Reculer de 10 secondes</string>
+    <string name="cd_forward_10">Avancer de 10 secondes</string>
+    <string name="player_speed">Vitesse</string>
+    <string name="cd_position">Position dans l\'enregistrement</string>
+
+    <!-- Réglages -->
+    <string name="settings_title">Réglages</string>
+    <string name="settings_mic_section">Micro à utiliser</string>
+    <string name="pref_aids">Vos appareils</string>
+    <string name="pref_aids_desc">Vos appareils s\'ils sont connectés, sinon le téléphone. Vous êtes prévenu à chaque changement.</string>
+    <string name="pref_phone">Téléphone</string>
+    <string name="pref_phone_desc">Utile pour poser le téléphone sur une table.</string>
+    <string name="settings_vibrations">Vibrations</string>
+    <string name="settings_vibrations_desc">Quand le micro change</string>
+    <string name="settings_folder">Dossier de sauvegarde</string>
+    <string name="settings_folder_default">Téléphone › Recordings › Enregistreur</string>
+
+    <!-- Notifications (écran verrouillé) -->
+    <string name="channel_recording">Enregistrement en cours</string>
+    <string name="channel_mic_changes">Changements de micro</string>
+    <string name="notif_ongoing">en cours</string>
+    <string name="notif_recording_title">Enregistrement · %s</string>
+    <string name="notif_paused_title">En pause · %s</string>
+    <string name="notif_paused_interruption_title">En pause pendant l\'appel · %s</string>
+    <string name="notif_mic_hearing_aids">Micro : vos appareils auditifs</string>
+    <string name="notif_mic_phone">Micro : téléphone</string>
+    <string name="action_open">Ouvrir</string>
+    <string name="notif_switch_title">Micro changé : téléphone</string>
+    <string name="notif_switch_disconnected">Vos appareils se sont déconnectés. L\'enregistrement continue.</string>
+    <string name="notif_switch_failed">Le micro de vos appareils n\'a pas répondu. L\'enregistrement continue.</string>
+</resources>
