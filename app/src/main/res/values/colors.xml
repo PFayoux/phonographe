@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="paper">#FCFCFD</color>
+    <color name="primary">#1B5E8C</color>
+    <color name="record">#C23B1A</color>
+    <color name="warn">#C98A1B</color>
+</resources>
